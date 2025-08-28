@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel;
+using System.ComponentModel.DataAnnotations;
 
 namespace SchoolServiceOptimizor.DomainClasses
 {
@@ -6,11 +7,12 @@ namespace SchoolServiceOptimizor.DomainClasses
 
     public class School
     {
+        [Key]
         [DisplayName("شناسه")]
-        public string Id { get; set; }
+        public string SchoolId { get; set; }
 
         [DisplayName("موقعیت")]
-        public Location Location { get; set; }
+        public Location SchoolLocation { get; set; }
     }
 
     #endregion

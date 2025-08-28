@@ -6,6 +6,9 @@
     /// </summary>
     public struct Location
     {
+        public string LocationId { get; set; }= Guid.NewGuid().ToString();
+
+        public string? LocationName { get; set; }
         public double X { get; set; }
         public double Y { get; set; }
 
